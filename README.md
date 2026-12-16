@@ -16,15 +16,15 @@ Python Crash Course — Eric Matthes.
 
 ## Daily Progress
 
-| Day    | Topic                           | Status      |
-| ------ | ------------------------------- | ----------- |
-| Day 01 | Variables and Simple Data Types | In Progress |
-| Day 02 | Lists                           | Pending     |
-| Day 03 | Loops                           | Pending     |
-| Day 04 | Conditions                      | Pending     |
-| Day 05 | Dictionaries                    | Pending     |
-| Day 06 | Functions                       | Pending     |
-| Day 07 | Revision and Practice           | Pending     |
+| Day    | Topic                           | Status       |
+| ------ | ------------------------------- | ------------ |
+| Day 01 | Variables and Simple Data Types | ✅ Completed |
+| Day 02 | Lists                           | Pending      |
+| Day 03 | Loops                           | Pending      |
+| Day 04 | Conditions                      | Pending      |
+| Day 05 | Dictionaries                    | Pending      |
+| Day 06 | Functions                       | Pending      |
+| Day 07 | Revision and Practice           | Pending      |
 
 Further topics will be added as I progress.
 
