@@ -20,9 +20,9 @@ Python Crash Course — Eric Matthes.
 | ------ | ------------------------------- | ------------ |
 | Day 01 | Variables and Simple Data Types | ✅ Completed |
 | Day 02 | Lists                           | ✅ Completed |
-| Day 03 | Loops                           | Pending      |
+| Day 03 | Loops                           | ✅ Completed |
 | Day 04 | Conditions                      | ✅ Completed |
-| Day 05 | Dictionaries                    | Pending      |
+| Day 05 | Dictionaries                    | ✅ Completed |
 | Day 06 | Functions                       | Pending      |
 | Day 07 | Revision and Practice           | Pending      |
 
