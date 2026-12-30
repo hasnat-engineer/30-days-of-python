@@ -27,53 +27,80 @@ physics_paper = {
 research_papers = [ml_paper, medicine_paper, physics_paper]
 
 
-active = True
 
-while active:
-    """ Let's take input from user to dispaly menu """
-    display_paper = input("Enter number for dispaly paper: ")
-    if display_paper == '1':
-        for research_paper in research_papers:
+def display_papers(papers):
+    """ dispaly papers menu """
+    for research_paper in papers:
+        print(research_paper['author'])
+        print(research_paper['field'])
+        print(research_paper['title'])
+        print(research_paper['year'])
+
+
+def search_by_year(papers, year):
+    """ Search paper by year """
+    flag = False
+    for research_paper in papers:
+        if research_paper['year'] == year:
             print(research_paper['author'])
             print(research_paper['field'])
             print(research_paper['title'])
             print(research_paper['year'])
 
-    elif display_paper == '2':
-        search_by_year = int(input("Search by year: "))
-        for research_paper in research_papers:
-            if search_by_year == research_paper['year']:
-                print(research_paper['author'])
-                print(research_paper['field'])
-                print(research_paper['title'])
-                print(research_paper['year'])
-        
-    elif display_paper == '3':
-        field = input("Enter field name: ")
-        author = input("Enter author name: ")
-        year = int(input("Place enter publication year: "))
-        title = input("Place enter the paper title: ")
+            flag = True
 
-        new_dict = {}
+    if flag == False:
+        print("Paper not found:")
 
-        new_dict['field'] = field
-        new_dict['author'] = author
-        new_dict['year'] = year
-        new_dict['title'] = title
 
-        research_papers.append(new_dict)
-        
-    elif display_paper == '4':
-        print("Thank you. Goodbye!")
-        break
-    else:
-        print("Place inter valid number")
-
-    choice = input("Do you want to repeat(yes/no): ")
-    if choice == 'no':
-        active = False
-
+def add_papers(papers):
+    """ Take paper as input and add it into papers"""
+    field = input("Enter field name: ")
+    author = input("Enter author name: ")
+    year = int(input("Place enter publication year: "))
+    title = input("Place enter the paper title: ")
     
+    new_dic = {}
+    
+    new_dic['field'] = field
+    new_dic['author'] = author
+    new_dic['year'] = year
+    new_dic['title'] = title
+    
+    papers.append(new_dic)
+
+        
+def show_menu():
+    """ Dispaly menu """
+    print("===== RESEARCH PAPER MANAGER =====")
+    print("1. Display all papers")
+    print("2. Search papers by year")
+    print("3. Add new paper")
+    print("4. Exit")
+
+        
+def main(papers):
+    while True:
+        show_menu()
+
+        choice = input("Place chose a valid number: ")
+
+        if choice == '1':
+            display_papers(papers)
+        elif choice == '2':
+            year = int(input("Enter yera: "))
+            search_by_year(papers, year)
+        elif choice == '3':
+            add_papers(papers)
+        elif choice == '4':
+            print("Good by:")
+            break
+        else:
+            print("Place enter valid number:")
+
+
+
+main(research_papers)
 
 
 
