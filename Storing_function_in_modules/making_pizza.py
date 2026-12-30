@@ -1,4 +1,11 @@
-import pizza
+# import pizza as p
+# # p is alias
 
-pizza.make_pizza(16, 'mushrooms', 'green pepers')
-pizza.make_pizza(16, 'pepperoni')
+# p.make_pizza(16, 'mushrooms', 'green pepers')
+# p.make_pizza(16, 'pepperoni')
+
+# we also import all function using *
+
+from pizza import *
+make_pizza(16, 'mushrooms', 'green pepers')
+make_pizza(16, 'pepperoni')
