@@ -1,4 +1,4 @@
-from research_paper_manager import show_menu, search_by_year, display_papers, add_papers
+from research_paper_manager import ResearchPaperManager
 ml_paper = {
     'field': 'machine learning',
     'author': 'hasnat',
@@ -22,20 +22,20 @@ physics_paper = {
 
 
 research_papers = [ml_paper, medicine_paper, physics_paper]
-
-def main(papers):
+papers = ResearchPaperManager(research_papers)
+def main():
     while True:
-        show_menu()
+        papers.show_menu()
 
         choice = input("Place chose a valid number: ")
 
         if choice == '1':
-            display_papers(papers)
+            papers.display_papers()
         elif choice == '2':
             year = int(input("Enter yera: "))
-            search_by_year(papers, year)
+            papers.search_by_year(year)
         elif choice == '3':
-            add_papers(papers)
+            papers.add_research_paper()
         elif choice == '4':
             print("Good by:")
             break
@@ -43,9 +43,7 @@ def main(papers):
             print("Place enter valid number:")
 
 
-
-main(research_papers)
-
+main()
 
 
 print(f"Total Research papers: {len(research_papers)}")
